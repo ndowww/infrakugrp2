@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <!-- ===== HEAD: judul, ikon, font, CSS ===== -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Beranda | INFRAKU</title>
+    <meta name="description" content="Pusat informasi dan infrastruktur digital kampus USU.">
+    <link rel="icon" type="image/svg+xml" href="img/ikon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <!-- ===== HEADER: logo, tombol bahasa, tombol menu (HP), menu utama ===== -->
+    <header>
+      <div class="in bar">
+        <a class="brand" href="index.html"><img src="img/ikon.svg" alt="" width="40" height="40">INFRA<b>KU</b></a>
+        <div class="lg" aria-label="Bahasa"><a href="index.html" lang="id" aria-current="true">ID</a><a href="en/index.html" lang="en">EN</a></div>
+        <input class="menu-cek" type="checkbox" id="menu" aria-label="Buka atau tutup menu">
+        <label class="burger" for="menu"><i></i><i></i><i></i></label>
+        <nav class="menu" aria-label="Menu utama">
+          <ul>
+            <li><a href="index.html" aria-current="page">Beranda</a></li>
+            <li class="dd">
+              <button class="dd-btn" type="button" aria-haspopup="true">Fasilitas</button>
+              <ul class="sub">
+                <li><a href="fasilitas-umum.html">Fasilitas umum</a></li>
+                <li><a href="fasilitas-kesehatan.html">Fasilitas kesehatan</a></li>
+                <li><a href="fasilitas-olahraga.html">Fasilitas olahraga</a></li>
+                <li><a href="fasilitas-kerohanian.html">Fasilitas kerohanian</a></li>
+                <li><a href="fasilitas.html">Semua fasilitas</a></li>
+              </ul>
+            </li>
+            <li class="dd">
+              <button class="dd-btn" type="button" aria-haspopup="true">Layanan</button>
+              <ul class="sub">
+                <li><a href="lab.html">Laboratorium</a></li>
+                <li><a href="wifi.html">Wi-Fi</a></li>
+                <li><a href="perpustakaan.html">Perpustakaan digital</a></li>
+              </ul>
+            </li>
+            <li><a href="kampus.html">Peta dan sejarah</a></li>
+            <li><a href="penilaian.html">Penilaian</a></li>
+            <li><a href="lapor.html" class="cta">Lapor masalah</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <!-- ===== ISI HALAMAN ===== -->
+    <main>
+      <div class="hero">
+        <div class="in">
+          <div>
+            <span class="tag">Pusat informasi kampus</span>
+            <h1>Jelajahi Fasilitas Kampus USU</h1>
+            <p>Lab, Wi-Fi, perpustakaan digital, dan fasilitas lain, semuanya ada di satu tempat. Ada yang rusak? Lapor langsung dari sini.</p>
+            <form class="srch" action="https://www.google.com/search" method="get" target="_blank" role="search">
+              <label class="sr" for="q">Cari</label>
+              <input id="q" name="q" type="search" placeholder="Cari informasi di usu.ac.id">
+              <input type="hidden" name="as_sitesearch" value="usu.ac.id">
+              <button type="submit">Cari</button>
+            </form>
+            <div class="chips">
+              <a href="wifi.html">Wi-Fi</a>
+              <a href="lab.html">Lab komputer</a>
+              <a href="perpustakaan.html">E-book dan jurnal</a>
+              <a href="fasilitas.html">Print dan scan</a>
+              <a href="kampus.html">Sejarah gedung</a>
+            </div>
+          </div>
+          <div class="vid">
+            <video autoplay muted loop playsinline aria-label="Video suasana kampus USU"><source src="video/hero.mp4" type="video/mp4"></video>
+            <span>Kampus USU</span>
+          </div>
+        </div>
+      </div>
+      <!-- ===== Paling sering dicari ===== -->
+      <section>
+        <div class="in">
+          <h2>Paling sering dicari</h2>
+          <p class="sub">Pintasan ke info yang paling banyak dibutuhkan mahasiswa.</p>
+          <div class="grid m2 g3">
+            <a class="card" href="lab.html">
+              <span class="ico">💻</span>
+              <h3>Lab komputer</h3>
+              <p>Lokasi, software, jadwal.</p>
+            </a>
+            <a class="card" href="wifi.html">
+              <span class="ico">📶</span>
+              <h3>Wi-Fi kampus</h3>
+              <p>Jaringan dan cara menyambung.</p>
+            </a>
+            <a class="card" href="perpustakaan.html">
+              <span class="ico">📚</span>
+              <h3>Perpustakaan digital</h3>
+              <p>E-book, jurnal, database.</p>
+            </a>
+            <a class="card" href="fasilitas.html">
+              <span class="ico">🎓</span>
+              <h3>Smart classroom</h3>
+              <p>Ruang kelas berteknologi.</p>
+            </a>
+            <a class="card" href="fasilitas.html">
+              <span class="ico">🖨️</span>
+              <h3>Print dan scan</h3>
+              <p>Layanan cetak dan pindai.</p>
+            </a>
+            <a class="card" href="wifi.html">
+              <span class="ico">🛠️</span>
+              <h3>Bantuan IT</h3>
+              <p>Kontak kalau koneksi bermasalah.</p>
+            </a>
+          </div>
+        </div>
+      </section>
+      <!-- ===== Jelajahi fasilitas kampus ===== -->
+      <section class="yl">
+        <div class="in">
+          <h2>Jelajahi fasilitas kampus</h2>
+          <p class="sub">Pilih aspek fasilitas yang ingin kamu lihat.</p>
+          <div class="grid g4">
+            <a class="card" href="fasilitas-umum.html">
+              <span class="ico">🏛️</span>
+              <h3>Fasilitas umum</h3>
+              <p>Ruang dan sarana yang dipakai bersama sivitas akademika.</p>
+            </a>
+            <a class="card" href="fasilitas-kesehatan.html">
+              <span class="ico">🩺</span>
+              <h3>Fasilitas kesehatan</h3>
+              <p>Layanan dan sarana kesehatan di lingkungan kampus.</p>
+            </a>
+            <a class="card" href="fasilitas-olahraga.html">
+              <span class="ico">⚽</span>
+              <h3>Fasilitas olahraga</h3>
+              <p>Lapangan dan sarana untuk berolahraga.</p>
+            </a>
+            <a class="card" href="fasilitas-kerohanian.html">
+              <span class="ico">🙏</span>
+              <h3>Fasilitas kerohanian</h3>
+              <p>Sarana untuk kegiatan kerohanian.</p>
+            </a>
+          </div>
+        </div>
+      </section>
+      <!-- ===== Status fasilitas hari ini ===== -->
+      <section class="gl">
+        <div class="in">
+          <h2>Status fasilitas hari ini</h2>
+          <p class="sub">Status mengikuti jam operasional. Status "sedang digunakan" dan "dalam perbaikan" diperbarui manual oleh tim berdasarkan info pengelola.</p>
+          <ul class="stat">
+            <li><span>Perpustakaan<small>Buka 08.00 sampai 21.00</small></span><span class="bd s-ok">✔ Tersedia selama jam buka</span></li>
+            <li><span>Lab komputer 1<small>Buka 08.00 sampai 16.00</small></span><span class="bd s-use">● Sedang digunakan</span></li>
+            <li><span>Proyektor ruang multimedia<small>Buka 08.00 sampai 16.00</small></span><span class="bd s-fix">✖ Dalam perbaikan</span></li>
+          </ul>
+          <p class="note">Terakhir diperbarui: isi tanggal. Jam di atas contoh, sesuaikan dengan data resmi.</p>
+        </div>
+      </section>
+      <section class="yl">
+        <div class="in row">
+          <div>
+            <h2>Infonya mudah dipahami?</h2>
+            <p class="sub flush">Nilai apakah informasi fasilitas mudah ditemukan dan dipahami. Masukanmu bikin web ini makin baik.</p>
+          </div>
+          <a class="btn" href="penilaian.html">Beri penilaian</a>
+        </div>
+      </section>
+    </main>
+    <!-- ===== FOOTER ===== -->
+    <footer>
+      <div class="in">
+        <div>
+          <img src="img/logo-dark.svg" alt="INFRAKU">
+          <p>Proyek akhir D3 Teknik Informatika, Fakultas Vokasi, Universitas Sumatera Utara.</p>
+        </div>
+        <div>
+          <h3>Halaman</h3>
+          <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="fasilitas.html">Fasilitas</a></li>
+            <li><a href="lab.html">Laboratorium</a></li>
+            <li><a href="wifi.html">Wi-Fi</a></li>
+            <li><a href="perpustakaan.html">Perpustakaan</a></li>
+            <li><a href="kampus.html">Peta dan sejarah</a></li>
+            <li><a href="penilaian.html">Penilaian</a></li>
+            <li><a href="lapor.html">Lapor</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Sumber data</h3>
+          <p><a href="https://www.usu.ac.id/id/kehidupan-kampus/fasilitas" target="_blank" rel="noopener">usu.ac.id/kehidupan-kampus/fasilitas</a></p>
+        </div>
+        <p class="c">Info status dan jam operasional dapat berubah. Cek ulang ke pengelola fasilitas.</p>
+      </div>
+    </footer>
+  </body>
+</html>
