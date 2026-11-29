@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Campus Wi-Fi | INFRAKU</title>
+    <meta name="description" content="Eduroam tutorial, device settings, and Wi-Fi troubleshooting at USU.">
+    <link rel="icon" type="image/svg+xml" href="../img/ikon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+  </head>
+  <body>
+    <header>
+      <div class="in bar">
+        <a class="brand" href="index.html"><img src="../img/ikon.svg" alt="" width="40" height="40">INFRA<b>KU</b></a>
+        <div class="lg" aria-label="Language"><a href="../wifi.html" lang="id">ID</a><a href="wifi.html" lang="en" aria-current="true">EN</a></div>
+        <input class="menu-cek" type="checkbox" id="menu" aria-label="Open or close the menu">
+        <label class="burger" for="menu"><i></i><i></i><i></i></label>
+        <nav class="menu" aria-label="Main menu">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li class="dd">
+              <button class="dd-btn" type="button" aria-haspopup="true">Facilities</button>
+              <ul class="sub">
+                <li><a href="fasilitas-umum.html">General facilities</a></li>
+                <li><a href="fasilitas-kesehatan.html">Health facilities</a></li>
+                <li><a href="fasilitas-olahraga.html">Sports facilities</a></li>
+                <li><a href="fasilitas-kerohanian.html">Spiritual facilities</a></li>
+              </ul>
+            </li>
+            <li class="dd aktif">
+              <button class="dd-btn" type="button" aria-haspopup="true">Services</button>
+              <ul class="sub">
+                <li><a href="lab.html">Labs</a></li>
+                <li><a href="wifi.html" aria-current="page">Wi-Fi</a></li>
+                <li><a href="perpustakaan.html">Digital library</a></li>
+              </ul>
+            </li>
+            <li><a href="kampus.html">Map and history</a></li>
+            <li><a href="penilaian.html">Feedback</a></li>
+            <li><a href="lapor.html" class="cta">Report a problem</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <div class="ban">
+        <div class="in">
+          <h1>Campus Wi-Fi</h1>
+          <p>An eduroam connection tutorial, settings for each device, and how to fix connection problems.</p>
+        </div>
+      </div>
+      <section>
+        <div class="in">
+          <h2>Wi-Fi connection tutorial</h2>
+          <p class="sub">Pick what suits you best: read the steps or watch the video.</p>
+          <div class="dua">
+            <div class="card">
+              <h3>Option 1: follow the steps</h3>
+              <p>Good if you prefer reading. Download it as a PDF to open offline.</p>
+              <ol class="langkah">
+                <li><span>Make sure you use the right account. Students: username NIM@students.usu.ac.id, SATU USU password. Staff: USU email as username, SIM SDM password.</span></li>
+                <li><span>Open the Wi-Fi settings on your device and choose the eduroam network.</span></li>
+                <li><span>Set it up for your device type (Android, iPhone/iPad/Mac, or Windows) as listed in the device settings section.</span></li>
+                <li><span>Enter your username and password, then tap Connect.</span></li>
+                <li><span>Once connected, use the internet wisely and follow the network rules.</span></li>
+              </ol>
+              <a class="btn" href="../pdf/tutorial-wifi-en.pdf" download>Download the tutorial (PDF)</a>
+            </div>
+            <div class="card">
+              <h3>Option 2: watch the video</h3>
+              <p>The eduroam connection guide from DITSINTEK USU, about 3.5 minutes.</p>
+              <figure>
+                <video class="video" controls preload="metadata" poster="../asset/poster-wifi.jpg"><source src="../video/tutorial-wifi.mp4" type="video/mp4">Your browser cannot play this video.</video>
+                <figcaption>Figure 1. Eduroam connection guide from DITSINTEK USU.</figcaption>
+              </figure>
+              <a class="btn y" href="../video/tutorial-wifi.mp4" download>Download the video</a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="gl">
+        <div class="in">
+          <h2>Settings for your device</h2>
+          <p class="sub">Follow the settings for your type of device.</p>
+          <div class="grid g3">
+            <div class="card">
+              <h3>Android</h3>
+              <ul>
+                <li>EAP method: choose TTLS.</li>
+                <li>Phase 2 authentication: choose GTC.</li>
+                <li>CA certificate: choose Do not validate.</li>
+                <li>Anonymous identity: leave it empty.</li>
+                <li>Fill in identity (username) and password, then tap Connect.</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h3>iPhone, iPad, and Mac</h3>
+              <ul>
+                <li>Enter your username and password.</li>
+                <li>When the Freeradius Certificate appears, choose Trust.</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h3>Windows</h3>
+              <ul>
+                <li>In the identity section, enter your username and password.</li>
+                <li>Windows 10 or newer is supported. Windows 8 is not supported.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section>
+        <div class="in">
+          <h2>Networks and access areas</h2>
+          <p class="sub">Wi-Fi networks you can use on campus.</p>
+          <div class="tw">
+            <table>
+              <caption>Campus Wi-Fi network</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Network</th>
+                  <th scope="col">Access area</th>
+                  <th scope="col">Notes</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>eduroam</td>
+                  <td>Campus areas covered by access points</td>
+                  <td>Log in with your USU account. Also works at other campuses that support eduroam.</td>
+                </tr>
+                <tr>
+                  <td>Perpustakaan Wifi Official</td>
+                  <td>fill area</td>
+                  <td>fill notes</td>
+                </tr>
+                <tr>
+                  <td>USU NET</td>
+                  <td>fill area</td>
+                  <td>fill notes</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+      <section class="yl">
+        <div class="in">
+          <h2>Connection problems and usage rules</h2>
+          <p class="sub">Read this before contacting support.</p>
+          <div class="grid g3">
+            <div class="card">
+              <h3>If you have connection problems</h3>
+              <ul>
+                <li>Windows 11 versions 23H2/24H2: security changes may affect authentication. Issues: Wi-Fi drops, sign in succeeds but login fails, or the password is correct but it still will not connect. Update your system before connecting.</li>
+                <li>Devices that generally do not support eduroam: older Android versions, devices without 802.1X or EAP, feature phones, and certain custom ROMs.</li>
+                <li>Moving around campus: not every device switches to the nearest access point automatically. If the signal weakens, tap Reconnect.</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h3>Network usage rules</h3>
+              <ul>
+                <li>Do not move network devices, especially access points.</li>
+                <li>Do not install your own network devices.</li>
+                <li>Do not use unauthorized VPNs. Report blocked apps or domains to DITSINTEK.</li>
+                <li>Do not access dangerous sites and apps.</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h3>Need help?</h3>
+              <p>DITSINTEK USU can help with eduroam.</p>
+              <p>WhatsApp: <a href="https://wa.me/6285175156983" target="_blank" rel="noopener">0851-7515-6983</a></p>
+              <p>Telegram: <a href="https://t.me/usuneta" target="_blank" rel="noopener">@usuneta</a></p>
+            </div>
+          </div>
+          <p class="note">Source: Eduroam Connection Guide video, DITSINTEK USU.</p>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="in">
+        <div>
+          <img src="../img/logo-dark.svg" alt="INFRAKU">
+          <p>Final project, D3 Informatics Engineering, Vocational Faculty, Universitas Sumatera Utara.</p>
+        </div>
+        <div>
+          <h3>Pages</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="fasilitas-umum.html">Facilities</a></li>
+            <li><a href="lab.html">Labs</a></li>
+            <li><a href="wifi.html">Wi-Fi</a></li>
+            <li><a href="perpustakaan.html">Library</a></li>
+            <li><a href="kampus.html">Map and history</a></li>
+            <li><a href="penilaian.html">Feedback</a></li>
+            <li><a href="lapor.html">Report</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Facility data</h3>
+          <p>Compiled by the INFRAKU team from the team documents and photos.</p>
+        </div>
+        <p class="c">Status and opening hours may change. Please confirm with the facility managers.</p>
+      </div>
+    </footer>
+  </body>
+</html>

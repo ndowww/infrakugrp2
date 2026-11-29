@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Rating and feedback | INFRAKU</title>
+    <meta name="description" content="Rate and give feedback on the INFRAKU site.">
+    <link rel="icon" type="image/svg+xml" href="../img/ikon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+  </head>
+  <body>
+    <header>
+      <div class="in bar">
+        <a class="brand" href="index.html"><img src="../img/ikon.svg" alt="" width="40" height="40">INFRA<b>KU</b></a>
+        <div class="lg" aria-label="Language"><a href="../penilaian.html" lang="id">ID</a><a href="penilaian.html" lang="en" aria-current="true">EN</a></div>
+        <input class="menu-cek" type="checkbox" id="menu" aria-label="Open or close the menu">
+        <label class="burger" for="menu"><i></i><i></i><i></i></label>
+        <nav class="menu" aria-label="Main menu">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li class="dd">
+              <button class="dd-btn" type="button" aria-haspopup="true">Facilities</button>
+              <ul class="sub">
+                <li><a href="fasilitas-umum.html">General facilities</a></li>
+                <li><a href="fasilitas-kesehatan.html">Health facilities</a></li>
+                <li><a href="fasilitas-olahraga.html">Sports facilities</a></li>
+                <li><a href="fasilitas-kerohanian.html">Spiritual facilities</a></li>
+              </ul>
+            </li>
+            <li class="dd">
+              <button class="dd-btn" type="button" aria-haspopup="true">Services</button>
+              <ul class="sub">
+                <li><a href="lab.html">Labs</a></li>
+                <li><a href="wifi.html">Wi-Fi</a></li>
+                <li><a href="perpustakaan.html">Digital library</a></li>
+              </ul>
+            </li>
+            <li><a href="kampus.html">Map and history</a></li>
+            <li><a href="penilaian.html" aria-current="page">Feedback</a></li>
+            <li><a href="lapor.html" class="cta">Report a problem</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <div class="ban">
+        <div class="in">
+          <h1>Rating and feedback</h1>
+          <p>Help us improve INFRAKU. It takes a minute, fields marked * are required.</p>
+        </div>
+      </div>
+      <section>
+        <div class="in">
+          <div class="card formkartu">
+            <form action="terima-kasih.html" method="get">
+              <fieldset>
+                <legend>About you (optional)</legend>
+                <div class="f"><label for="nama">Name</label><input type="text" id="nama" name="nama" placeholder="Enter your name"></div>
+                <div class="f"><label for="email">Email</label><input type="email" id="email" name="email" placeholder="Enter your email"></div>
+                <div class="f">
+                  <label for="status">You are</label>
+                  <select id="status" name="status">
+                    <option value="">-- Choose --</option>
+                    <option value="mahasiswa">Student</option>
+                    <option value="dosen">Lecturer</option>
+                    <option value="tendik">Staff</option>
+                    <option value="tamu">Guest or visitor</option>
+                  </select>
+                </div>
+                <div class="f"><label for="angkatan">Year of entry</label><input type="number" id="angkatan" name="angkatan" min="2015" max="2026" placeholder="2025"></div>
+              </fieldset>
+              <fieldset>
+                <legend>Your rating</legend>
+                <div class="f">
+                  <label for="bagian">Section you are rating *</label>
+                  <select id="bagian" name="bagian" required>
+                    <option value="">-- Choose --</option>
+                    <option value="beranda">Home</option>
+                    <option value="fasilitas">Facilities</option>
+                    <option value="lab">Labs</option>
+                    <option value="wifi">Wi-Fi</option>
+                    <option value="perpustakaan">Digital library</option>
+                    <option value="kampus">Map and history</option>
+                    <option value="lapor">Report a problem</option>
+                    <option value="semua">The whole site</option>
+                  </select>
+                </div>
+                <div class="f">
+                  <p class="judul">How easy was it to find information? *</p>
+                  <div class="opsi">
+                    <label><input type="radio" name="kemudahan" value="1" required>1 - Hard</label>
+                    <label><input type="radio" name="kemudahan" value="2">2</label>
+                    <label><input type="radio" name="kemudahan" value="3">3</label>
+                    <label><input type="radio" name="kemudahan" value="4">4</label>
+                    <label><input type="radio" name="kemudahan" value="5">5 - Very easy</label>
+                  </div>
+                </div>
+                <div class="f">
+                  <p class="judul">How clear was the information? *</p>
+                  <div class="opsi">
+                    <label><input type="radio" name="kejelasan" value="1" required>1 - Confusing</label>
+                    <label><input type="radio" name="kejelasan" value="2">2</label>
+                    <label><input type="radio" name="kejelasan" value="3">3</label>
+                    <label><input type="radio" name="kejelasan" value="4">4</label>
+                    <label><input type="radio" name="kejelasan" value="5">5 - Very clear</label>
+                  </div>
+                </div>
+                <div class="f">
+                  <p class="judul">What works well? (choose any)</p>
+                  <div class="opsi">
+                    <label><input type="checkbox" name="aspek[]" value="tampilan">Look and feel</label>
+                    <label><input type="checkbox" name="aspek[]" value="menu">Easy navigation</label>
+                    <label><input type="checkbox" name="aspek[]" value="lengkap">Complete information</label>
+                    <label><input type="checkbox" name="aspek[]" value="tutorial">Wi-Fi tutorial</label>
+                    <label><input type="checkbox" name="aspek[]" value="bahasa">Two languages (ID and EN)</label>
+                    <label><input type="checkbox" name="aspek[]" value="hp">Mobile layout</label>
+                  </div>
+                </div>
+              </fieldset>
+              <fieldset>
+                <legend>Suggestions</legend>
+                <div class="f">
+                  <label for="saran">Suggestions or feedback *</label>
+                  <textarea id="saran" name="saran" rows="5" cols="30" minlength="10" placeholder="Write your suggestion (at least 10 characters)" required></textarea>
+                </div>
+                <div class="f"><label for="tautan">Link to the page you mean</label><input type="url" id="tautan" name="tautan" placeholder="https://..."></div>
+              </fieldset>
+              <div class="aksi"><input class="btn" type="submit" value="Send rating"><input class="btn y" type="reset" value="Reset"></div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="in">
+        <div>
+          <img src="../img/logo-dark.svg" alt="INFRAKU">
+          <p>Final project, D3 Informatics Engineering, Vocational Faculty, Universitas Sumatera Utara.</p>
+        </div>
+        <div>
+          <h3>Pages</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="fasilitas-umum.html">Facilities</a></li>
+            <li><a href="lab.html">Labs</a></li>
+            <li><a href="wifi.html">Wi-Fi</a></li>
+            <li><a href="perpustakaan.html">Library</a></li>
+            <li><a href="kampus.html">Map and history</a></li>
+            <li><a href="penilaian.html">Feedback</a></li>
+            <li><a href="lapor.html">Report</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Facility data</h3>
+          <p>Compiled by the INFRAKU team from the team documents and photos.</p>
+        </div>
+        <p class="c">Status and opening hours may change. Please confirm with the facility managers.</p>
+      </div>
+    </footer>
+  </body>
+</html>
