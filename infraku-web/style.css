@@ -79,6 +79,7 @@ header {
 
 .brand b {
   color: var(--y);
+  margin-left: -10px;
 }
 
 .lg {
