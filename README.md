@@ -96,6 +96,5 @@ infraku-web/
 
 - Formulir **Penilaian** mengarah ke halaman terima kasih, tetapi isinya tidak disimpan karena website tidak memiliki server atau database. Untuk menyimpan masukan pengunjung, gunakan layanan seperti Google Form.
 - Formulir **Lapor masalah** ditampilkan dari Google Form.
-- Tautan WhatsApp di halaman Lapor masalah (`wa.me/62XXXXXXXXXXX`) masih berupa contoh dan perlu diganti dengan nomor yang benar.
 - Beberapa kartu galeri masih berisi teks pengisi seperti "isi keterangan singkat" dan perlu diganti dengan data resmi.
 - Jam operasional dan status fasilitas dapat berubah. Pengunjung disarankan memeriksa ulang ke pengelola fasilitas.
