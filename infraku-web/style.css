@@ -63,18 +63,12 @@ header {
 }
 
 .brand {
-  display: flex;
-  align-items: center;
-  gap: 10px;
+  display: block;
   margin-right: auto;
-  text-decoration: none;
-  font-weight: 800;
-  font-size: 1.4rem;
-}
-
+  
 .brand img {
-  width: 40px;
-  height: 40px;
+  vertical-align: middle;
+  margin-right: 10px;
 }
 
 .brand b {
