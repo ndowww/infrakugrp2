@@ -351,15 +351,87 @@ h1 {
   display: block;
 }
 
-.vid span {
+.vid figcaption {
   position: absolute;
   left: 12px;
   bottom: 12px;
+  max-width: calc(100% - 24px);
+  margin: 0;
   background: #fff;
   border: 2px solid var(--ink);
   border-radius: 99px;
   padding: 2px 12px;
+  font-size: 1rem;
+  font-style: normal;
   font-weight: 800;
+}
+
+.vid input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.vid figure {
+  display: none;
+  position: absolute;
+  inset: 0;
+}
+
+#h1:checked~.s1,
+#h2:checked~.s2,
+#h3:checked~.s3,
+#h4:checked~.s4,
+#h5:checked~.s5,
+#h6:checked~.s6,
+#h7:checked~.s7,
+#h8:checked~.s8,
+#h9:checked~.s9,
+#h10:checked~.s10,
+#h11:checked~.s11,
+#h12:checked~.s12,
+#h13:checked~.s13,
+#h14:checked~.s14,
+#h15:checked~.s15,
+#h16:checked~.s16,
+#h17:checked~.s17,
+#h18:checked~.s18,
+#h19:checked~.s19 {
+  display: block;
+}
+
+.vid label {
+  position: absolute;
+  top: 50%;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  margin-top: -22px;
+  background: #fff;
+  border: 3px solid var(--ink);
+  border-radius: 99px;
+  font-size: 1.6rem;
+  font-weight: 800;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.vid label:nth-of-type(1) {
+  left: 10px;
+}
+
+.vid label:nth-of-type(2) {
+  right: 10px;
+}
+
+.vid label:hover {
+  background: var(--y);
+}
+
+.vid input:focus-visible~figure label {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
 }
 
 section {
