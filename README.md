@@ -35,11 +35,11 @@ Tombol **ID / EN** di pojok kanan atas header berpindah ke halaman yang sama pad
 | Beranda | `index.html` | Pencarian di usu.ac.id, pintasan info, jelajah fasilitas, status dan jam operasional fasilitas umum |
 | Fasilitas umum | `fasilitas-umum.html` | Galeri 10 fasilitas umum dan peta halte bus Linus |
 | Fasilitas kesehatan | `fasilitas-kesehatan.html` | Poliklinik, Rumah Sakit Gigi dan Mulut, Rumah Sakit Prof. Dr. Chairuddin P. Lubis |
-| Fasilitas olahraga | `fasilitas-olahraga.html` | Lapangan sepak bola, basket, futsal, tenis, dan sanggar kebugaran |
+| Fasilitas olahraga | `fasilitas-olahraga.html` | Lapangan sepak bola, basket, futsal, tenis, dan voli |
 | Fasilitas kerohanian | `fasilitas-kerohanian.html` | Sarana kegiatan kerohanian |
 | Laboratorium | `lab.html` | Jam operasional lab, tata tertib, dan unduhan peraturan (PDF) |
 | Wi-Fi | `wifi.html` | Tutorial menyambung (video dan PDF), pengaturan per perangkat, area akses, kontak bantuan |
-| Perpustakaan digital | `perpustakaan.html` | Akses cepat ke perpustakaan, kelas digital, dan sistem akademik USU, serta fasilitas DLC |
+| Perpustakaan digital | `perpustakaan.html` | Akses cepat ke Perpustakaan digital, Kelas USU, dan Database akademik, serta fasilitas DLC (Digital Learning Centre) |
 | Peta dan sejarah | `kampus.html` | Peta area kampus, peta halte Linus, sejarah gedung, dan unduhan PDF sejarah |
 | Penilaian | `penilaian.html` | Formulir penilaian dan masukan |
 | Lapor masalah | `lapor.html` | Formulir Google Form untuk melaporkan fasilitas yang rusak |
@@ -82,7 +82,6 @@ infraku-web/
 **Mengganti foto fasilitas.** Timpa file di folder `asset/` dengan foto baru yang bernama sama, misalnya `asset/umum/umum-01.jpg`. Foto yang disarankan berukuran sekitar 1600 x 900 piksel.
 
 **Foto yang masih perlu ditambahkan:**
-- `asset/olahraga/olahraga-05.jpg` (Sanggar Kebugaran)
 - `asset/sejarah/induk-fk.jpg` (Gedung Induk Fakultas Kedokteran)
 
 **Mengganti teks atau link.** Buka file HTML halaman yang bersangkutan, cari teksnya, lalu ubah. Setiap perubahan perlu dilakukan di dua file: versi Indonesia dan versi Inggris di folder `en/`.
@@ -97,5 +96,6 @@ infraku-web/
 
 - Formulir **Penilaian** mengarah ke halaman terima kasih, tetapi isinya tidak disimpan karena website tidak memiliki server atau database. Untuk menyimpan masukan pengunjung, gunakan layanan seperti Google Form.
 - Formulir **Lapor masalah** ditampilkan dari Google Form.
+- Tautan WhatsApp di halaman Lapor masalah (`wa.me/62XXXXXXXXXXX`) masih berupa contoh dan perlu diganti dengan nomor yang benar.
 - Beberapa kartu galeri masih berisi teks pengisi seperti "isi keterangan singkat" dan perlu diganti dengan data resmi.
 - Jam operasional dan status fasilitas dapat berubah. Pengunjung disarankan memeriksa ulang ke pengelola fasilitas.
